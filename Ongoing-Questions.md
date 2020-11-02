@@ -1,6 +1,8 @@
 ### (11/2/2020)
 1.  Bonus reflection - individual or as a team?
+    * Team
 2.  Bonus project - how are we doing (what he means by analyze OSU)?
+    * Tbh, don't worry too much about OSU. Get what we can...
 3.  Verify - get drive cycle based on EM, then use for the battery pack?
     * Base it on the EM, and to do the 1/4 mile as fast as possible.
 4.  Loss of battery - how to do?

@@ -6,6 +6,8 @@
 5.  Can we use battery used in lab?
 6.  Lecture links for batteries.
 7.  Lab questions
+    * Nominal and typical are likely synonyms. Unsure tbh. "Use the typical and nominal voltage".
+    * Test 2, finding equation for nonlinear element - current is a function of the voltage and average power
 
 ### (10/3/2020)
 1. Can we use the equations listed  below to generate the 1/4 mile acceleration plot?

@@ -2,7 +2,12 @@
 1.  Bonus reflection - individual or as a team?
 2.  Bonus project - how are we doing (what he means by analyze OSU)?
 3.  Verify - get drive cycle based on EM, then use for the battery pack?
+    * Base it on the EM, and to do the 1/4 mile as fast as possible.
 4.  Loss of battery - how to do?
+    * No, we don't know how to do this yet.
+      * Look at charging/discharging plot at sections where all the temperatures have similar results (e.g. beginnings).
+      * Internal resistance represents loss.
+      * Lucy has a pic of his explanation.
 5.  Can we use battery used in lab?
 6.  Lecture links for batteries.
 7.  Lab questions

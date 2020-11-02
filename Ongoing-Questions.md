@@ -1,3 +1,12 @@
+### (11/2/2020)
+1.  Bonus reflection - individual or as a team?
+2.  Bonus project - how are we doing (what he means by analyze OSU)?
+3.  Verify - get drive cycle based on EM, then use for the battery pack?
+4.  Loss of battery - how to do?
+5.  Can we use battery used in lab?
+6.  Lecture links for batteries.
+7.  Lab questions
+
 ### (10/3/2020)
 1. Can we use the equations listed  below to generate the 1/4 mile acceleration plot?
 ![](https://github.com/Lucy-Rukstales/JGL_Electric_Motorcycle/blob/master/Equation.JPG)

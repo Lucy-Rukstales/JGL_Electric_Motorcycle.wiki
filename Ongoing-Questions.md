@@ -1,5 +1,4 @@
-### (11/14/2020) 
-:troll face
+### (11/14/2020) :trollface:
 1.  Mechanical Design - plots vs. distance? Ours are currently vs. time
 2.  Calculating battery loss
 3.  Selecting transistors based on current.  Current going into the motor - looking at graph for motor seems huge- also says it's DC voltage?
